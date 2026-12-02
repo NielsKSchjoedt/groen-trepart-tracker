@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-30T17:46:04.266239+00:00",
+  "fetched_at": "2026-12-02T00:42:14.631648+00:00",
   "endpoints": {
     "master-data": {
       "subsidy_schemes": 24,
@@ -12,23 +12,23 @@
       }
     },
     "projects": {
-      "total_count": 1856,
+      "total_count": 1888,
       "by_status": {
-        "6": 901,
-        "10": 810,
-        "15": 145
+        "6": 928,
+        "10": 814,
+        "15": 146
       },
-      "total_nitrogen_reduction_T": 7339.388,
-      "total_extraction_effort_ha": 110521.385
+      "total_nitrogen_reduction_T": 7484.7,
+      "total_extraction_effort_ha": 111740.509
     },
     "plans": {
       "total_plans": 37,
       "nitrogen_goal_T": 12776.437,
-      "nitrogen_achieved_T": 7263.815,
-      "nitrogen_progress_pct": 56.9,
-      "established_projects": 151,
-      "establishment_grant_projects": 822,
-      "preliminary_grant_projects": 932,
+      "nitrogen_achieved_T": 7409.128,
+      "nitrogen_progress_pct": 58.0,
+      "established_projects": 152,
+      "establishment_grant_projects": 826,
+      "preliminary_grant_projects": 960,
       "sketch_projects": 5114
     },
     "vos": {
@@ -44,35 +44,44 @@
     "source": "wfs",
     "wfsLayer": "mars:projekter_samlet",
     "wfsUrl": "https://mars.sgav.dk/geo/wfs",
-    "wfsCount": 1832,
-    "count": 1856,
-    "restFallbackCount": 24,
+    "wfsCount": 1856,
+    "count": 1888,
+    "restFallbackCount": 33,
     "restFallbackIds": [
-      "04fba472-a562-4103-90ec-e8fa5b7a9afd",
-      "0cf7ac1c-4128-4fc9-8992-2885dd669cd2",
-      "19329669-c233-4039-a5d5-14d2313fe53d",
-      "243c0fcc-42eb-4dd9-a7b2-dfe25e8d2d8a",
-      "2e637a91-c351-4e55-8a5f-72008eea86d3",
-      "3866cb31-b6f2-4c11-953a-0086e0355b0c",
-      "4e743043-a02d-40b5-bc5d-fcf0208bfe81",
-      "57ffb143-dc96-46c5-86af-443ce906b056",
-      "586a76aa-4fba-44e7-b3d0-dd564a4b9976",
-      "619c9f7f-ac21-43d5-a4ae-e80edfc57b03",
-      "7bd3dee8-5026-4c52-85ee-7e7769cfbbea",
-      "a3c8b3d2-bab2-49fa-b7d1-cf7e535b0866",
-      "a9a71e0b-3cf8-4df2-a9e9-8f61a2a41e7a",
-      "b4c6ce5e-1d8c-43de-b1ba-0f301d252abe",
-      "bfcc4946-4b53-4ace-877b-92116d70824c",
-      "c3e82d5d-5447-4e2e-9a22-3587579cf025",
-      "ca5ef859-a125-4f72-9399-c2337830b014",
-      "d223b3a8-b4f8-4af4-9dc5-558375f74295",
-      "d9fa506b-f7eb-423f-96d4-a7926f95fc47",
-      "e9cc8b1c-2d6c-47bd-a103-0e00eff96e82",
-      "eab096d1-e2bf-42ed-9f8f-3fef1e834d81",
-      "ece6f263-f056-46b9-9930-782305827367",
-      "fadf6270-6abd-4322-9425-602487c36cb7",
-      "fc6e6284-f87f-492d-8f24-132cb4a6c364"
+      "00e8646f-1c8f-4bce-9af5-00adb7ef7931",
+      "03213b6b-220d-4401-8f71-12b2653b20f9",
+      "03542e64-004b-4459-b1cf-c697bcab2df1",
+      "0e8ca91c-e8cc-48f4-9e24-d0461f577b01",
+      "1071a95c-b9ee-4c36-8ed7-10d6eb985419",
+      "141534c8-5de0-4a61-bb58-0947f99a5942",
+      "20bb8910-b0ff-4add-851f-2659ebbb624b",
+      "25c70647-3345-4c4f-8b76-d54947b57764",
+      "289bb0d6-9300-47c3-9c35-797222a2c72e",
+      "330e2b25-08f9-41f6-8018-0e873f453e7b",
+      "34602a30-782f-4778-a7df-6d70257575aa",
+      "39432cb0-35ac-4370-b010-131b36611754",
+      "3c3fc6da-ef67-459e-bdb0-6422b6fdb567",
+      "40bec78b-1ec2-4d6d-a5f0-a5e2c9fbad90",
+      "4164a69a-bf39-44e7-b371-b40747008232",
+      "468ebe3d-0964-413e-baea-9a2daac2fb23",
+      "516fea52-e592-4551-b906-5895f10ff118",
+      "5f432fe5-1f92-4ded-a6b2-9dc50fcd7e49",
+      "60749922-7fba-4e3e-b938-b7f7f40e7135",
+      "6958e10a-4bca-4b60-a402-40f97b0e736c",
+      "7ccb1f2f-16c2-4f85-bd3e-f8e83a8d6211",
+      "866d460a-db3f-469b-b357-4349b1a34dff",
+      "8981076e-07cc-4e23-b68f-19d73aec41a6",
+      "89e5b1ca-d553-4ada-a15b-974749cf9311",
+      "b51f3d6c-cd68-4284-9793-790faf0cc977",
+      "b57d53f7-a496-4d2b-8168-0324a28eb363",
+      "bc34c446-3b86-468a-855c-725cfcd78973",
+      "bd0c0d73-4217-48a6-a798-0847d90cb8d8",
+      "bd3b8f1c-ea3e-4768-a510-f94611b845ed",
+      "c5053a52-6291-4834-812b-95a8ed19d4e7",
+      "d1b159dd-4b9f-46bf-9610-f641eee08028",
+      "df62acd7-1c67-4e94-8f16-f141a2344550",
+      "ebd430e2-cd29-4bfd-81f5-e2de1413bc73"
     ],
-    "wfsUpdated": "2026-11-30T01:00:00.003000+00:00"
+    "wfsUpdated": "2026-12-01T01:00:00.002000+00:00"
   }
 }
