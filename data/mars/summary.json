@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-07T17:52:48.970712+00:00",
+  "fetched_at": "2026-12-08T17:26:27.573923+00:00",
   "endpoints": {
     "master-data": {
       "subsidy_schemes": 24,
@@ -12,23 +12,23 @@
       }
     },
     "projects": {
-      "total_count": 1992,
+      "total_count": 2007,
       "by_status": {
-        "6": 979,
+        "6": 993,
         "10": 864,
-        "15": 149
+        "15": 150
       },
-      "total_nitrogen_reduction_T": 7710.025,
-      "total_extraction_effort_ha": 113565.098
+      "total_nitrogen_reduction_T": 7762.794,
+      "total_extraction_effort_ha": 113928.825
     },
     "plans": {
       "total_plans": 37,
       "nitrogen_goal_T": 12776.437,
-      "nitrogen_achieved_T": 7634.453,
-      "nitrogen_progress_pct": 59.8,
-      "established_projects": 155,
+      "nitrogen_achieved_T": 7687.221,
+      "nitrogen_progress_pct": 60.2,
+      "established_projects": 156,
       "establishment_grant_projects": 876,
-      "preliminary_grant_projects": 1013,
+      "preliminary_grant_projects": 1027,
       "sketch_projects": 5114
     },
     "vos": {
@@ -44,47 +44,27 @@
     "source": "wfs",
     "wfsLayer": "mars:projekter_samlet",
     "wfsUrl": "https://mars.sgav.dk/geo/wfs",
-    "wfsCount": 1956,
-    "count": 1992,
-    "restFallbackCount": 36,
+    "wfsCount": 1992,
+    "count": 2007,
+    "restFallbackCount": 16,
     "restFallbackIds": [
-      "03e42b5f-ae58-4a09-b481-92f082279ac9",
-      "069c29ca-2ea7-45b5-b2d2-865306fcd2ac",
-      "07a82ab6-6c85-4efb-8f44-2dcc402ae0f3",
-      "0d7d5db4-8f86-419d-bcb2-c6811783504f",
-      "1161894c-f0b2-4a26-b7e0-afa754847551",
-      "17fde2f8-62d3-400d-a8e6-871845adaa75",
-      "23167e0b-c07b-4578-8295-18086c9363fb",
-      "2c2623e4-abb8-41f7-85cc-eca5678890ea",
-      "2f4dd4ac-2a89-4e38-b201-effb60905f99",
-      "31184367-32f1-437d-87e5-9ac467dafa7e",
-      "365e965b-e5b3-4d7e-92c6-c1b29d62d5a4",
-      "3bb79858-78e1-420f-89e9-be3e5bdfb20d",
-      "3bcf8b53-9040-4839-867e-957385d0c901",
-      "3d595f8d-2820-4043-9d36-fff03b208a98",
-      "484c0b0a-14a2-4a35-88c3-2c64120e6477",
-      "6a714b0f-f275-4832-8df7-ab4031fdce16",
-      "7be42681-bbf3-4942-88e9-cfe809f2674b",
-      "96fb1826-38a1-4939-b0ef-86fb090aed12",
-      "973d7051-a4ee-48c0-a9a7-0bec6bad8882",
-      "9c734430-5792-406f-9a33-4b9a70ef1214",
-      "aade3e36-ac0f-41c8-a583-990c028c7722",
-      "ab13d7fc-0041-4d47-970b-010ca924ecc7",
-      "ac21bffd-cfda-4359-8acd-14f20fd6f808",
-      "afd5e621-1ec0-4ca4-8976-b3862f85a70d",
-      "b26a63c2-98bd-470d-93e1-af025d662d42",
-      "b5599df9-c817-4156-bd42-4ffdcfbc28c7",
-      "b5e6b60b-5e60-4987-b738-7c78994f8018",
-      "b65c3abb-cac5-476b-97df-ee4c5ffb20d8",
-      "c9dac6a8-fc92-4e2f-8acc-531623cf2b7a",
-      "ca2104e5-0c52-49a2-a8c8-1a8f3bb9876b",
-      "cae7a416-800c-4be6-9326-d138d84f0390",
-      "db1af06a-b2db-4409-9504-acb25d416494",
-      "dc5ff1c5-7f43-46ab-ab3f-de19491a467d",
-      "e5a9f7f6-be2b-4a03-89f4-65ebb19f4109",
-      "e8a31f7d-1826-4a97-a73a-608e756c5d42",
-      "eb186a8f-ee2f-4500-a08d-a236fc09bb84"
+      "07c2db9c-d0b0-4729-99c5-5f85dd299f68",
+      "1797457f-8f85-4aef-b8e5-8083798c99f8",
+      "1dd72d58-fc3a-4bc5-ae4d-83938ca0055f",
+      "3a8f5d65-5654-46dd-9397-3b1edf990df6",
+      "3aca426e-2eee-4d83-949d-388a8c28f6ce",
+      "3c80212f-8c61-417f-a02f-5d815570dd4f",
+      "50f1505c-bb99-475e-82d7-db034e51c56f",
+      "6aa4e41b-ddcc-4e2e-8209-db2fa64dc717",
+      "6e0f59fa-198b-4e9a-84c2-3fad32b0bde4",
+      "c80d8e98-40b4-4a7e-a23d-efd32a54b33b",
+      "cba7efe6-69a0-451c-a541-02c5c19ed242",
+      "d2d9049a-03c9-46e7-ac68-6435cb150896",
+      "dde86ac9-5c77-44e0-b2da-3d3954f4560c",
+      "e9bb085c-aac7-4f7a-aeb3-9ef8b5c8d001",
+      "f38da7f0-960a-4598-a2d1-878840edd2f8",
+      "fc8895b5-a706-466d-a3e7-40bfac17b4b5"
     ],
-    "wfsUpdated": "2026-12-07T01:00:00.006000+00:00"
+    "wfsUpdated": "2026-12-08T01:00:00.002000+00:00"
   }
 }
