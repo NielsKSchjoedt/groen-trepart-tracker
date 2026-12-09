@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-08T17:26:27.573923+00:00",
-  "builtAt": "2026-12-08T17:36:40.316814+00:00",
+  "fetchedAt": "2026-12-09T19:40:05.538875+00:00",
+  "builtAt": "2026-12-09T19:53:35.883089+00:00",
   "sources": {
     "mars": {
       "name": "MARS — Miljøstyrelsens Administrative Registrerings System",
@@ -10,15 +10,15 @@
         "source": "wfs",
         "wfsLayer": "mars:projekter_samlet",
         "wfsUrl": "https://mars.sgav.dk/geo/wfs",
-        "wfsCount": 1992,
-        "count": 2007,
-        "restFallbackCount": 16,
-        "wfsUpdated": "2026-12-08T01:00:00.002000+00:00"
+        "wfsCount": 2007,
+        "count": 2020,
+        "restFallbackCount": 13,
+        "wfsUpdated": "2026-12-09T01:00:00.127000+00:00"
       },
       "description": "Official project registry for nitrogen reduction, wetland extraction, and afforestation projects under the Danish Green Tripartite Agreement.",
       "maintainer": "Miljøstyrelsen (Danish Environmental Protection Agency)",
       "license": "Public data (Danish public sector open data)",
-      "fetchedAt": "2026-12-08T17:26:27.573923+00:00"
+      "fetchedAt": "2026-12-09T19:40:05.538875+00:00"
     },
     "dawa": {
       "name": "DAGI — Danmarks Administrative Geografiske Inddeling (kommunegrænser)",
@@ -28,7 +28,7 @@
       "maintainer": "Klimadatastyrelsen (Danish Agency for Climate Data)",
       "license": "Public data (Danish public sector open data)",
       "coordinateSystem": "EPSG:25832",
-      "fetchedAt": "2026-12-08T17:26:34.170580+00:00"
+      "fetchedAt": "2026-12-09T19:40:13.702926+00:00"
     },
     "natura2000": {
       "name": "Natura 2000 — EU Habitat & Birds Directive Protected Areas",
@@ -39,7 +39,7 @@
       "license": "Public data (EU INSPIRE directive)",
       "coordinateSystem": "EPSG:25832",
       "disclaimer": "Marine/terrestrial classification is heuristic (name-based with area threshold). For precise split, a spatial overlay with coastline data would be needed.",
-      "fetchedAt": "2026-12-08T17:27:47.603598+00:00"
+      "fetchedAt": "2026-12-09T19:43:06.002969+00:00"
     },
     "section3": {
       "name": "§3-beskyttede naturtyper (Naturbeskyttelseslovens §3)",
@@ -64,7 +64,7 @@
       "license": "Public data (EU INSPIRE directive)",
       "coordinateSystem": "EPSG:25832",
       "disclaimer": "MARS tracks afforestation only within its water quality project system. Klimaskovfonden data is now fetched live from their WFS endpoint. The true national afforestation rate also includes state and private planting tracked by Naturstyrelsen and SGAV.",
-      "fetchedAt": "2026-12-08T17:28:58.284877+00:00"
+      "fetchedAt": "2026-12-09T19:44:27.465951+00:00"
     },
     "dst": {
       "name": "Danmarks Statistik (Statistics Denmark)",
@@ -82,7 +82,7 @@
       "description": "Voluntary afforestation and lowland projects tracked by the Danish Climate Forest Fund. Polygon geometries fetched via WFS; area computed from geometry.",
       "coordinateSystem": "EPSG:4326",
       "disclaimer": "Area is computed from WFS polygon geometry (Shoelace formula). May differ slightly from Klimaskovfonden's own registry figures. The WFS layer may lag behind the Power BI registry.",
-      "fetchedAt": "2026-12-08T17:27:50.716241+00:00"
+      "fetchedAt": "2026-12-09T19:43:10.615738+00:00"
     },
     "naturstyrelsenSkov": {
       "name": "Naturstyrelsen statslig skovrejsning",
@@ -93,7 +93,7 @@
       "coordinateSystem": "EPSG:25832 (UTM32N) → converted to WGS84",
       "disclaimer": "MARS has an 'NST Skovrejsning' subsidy scheme defined but with 0 projects registered. This data bridges that gap via WFS. Not all website-listed projects appear in the WFS yet.",
       "marsSchemeNote": "MARS scheme 'NST Skovrejsning' (5551b8e5-cc17-4e86-89a0-6e763f5594f0) exists but is empty. The ETL monitors it for future data.",
-      "fetchedAt": "2026-12-08T17:28:32.427258Z"
+      "fetchedAt": "2026-12-09T19:43:59.067596Z"
     }
   },
   "national": {
@@ -113,8 +113,8 @@
     "progress": {
       "nitrogen": {
         "goalT": 12776.4,
-        "totalT": 7694.3,
-        "totalProgressPct": 60.2,
+        "totalT": 7754.7,
+        "totalProgressPct": 60.7,
         "permanentEkstensivering": {
           "T": 51.6,
           "count": 896,
@@ -130,7 +130,7 @@
             "description": "Etableringstilsagn — approved for construction, not yet built"
           },
           "preliminary": {
-            "T": 6883.5,
+            "T": 6943.9,
             "description": "Forundersøgelsestilsagn — preliminary investigation granted"
           }
         },
@@ -139,8 +139,8 @@
       },
       "extraction": {
         "goalHa": 140000,
-        "totalHa": 113928.8,
-        "totalProgressPct": 81.4,
+        "totalHa": 114404.7,
+        "totalProgressPct": 81.7,
         "byPhase": {
           "established": {
             "ha": 734.8,
@@ -151,7 +151,7 @@
             "description": "Etableringstilsagn — approved for construction, not yet built"
           },
           "preliminary": {
-            "ha": 84915.9,
+            "ha": 85391.8,
             "description": "Forundersøgelsestilsagn — preliminary investigation granted"
           }
         },
@@ -330,15 +330,15 @@
       }
     },
     "projectPipeline": {
-      "total": 2007,
+      "total": 2020,
       "phases": {
         "sketches": {
-          "count": 4955,
+          "count": 4951,
           "description": "Skitse — early concept, not yet formally assessed",
           "implemented": false
         },
         "assessed": {
-          "count": 993,
+          "count": 1006,
           "description": "Forundersøgelsestilsagn",
           "implemented": false
         },
@@ -359,15 +359,15 @@
     "byPipelinePhase": {
       "nitrogen": {
         "sketch": {
-          "count": 4200,
-          "nitrogenT": 12038.3,
-          "extractionHa": 108822.9,
+          "count": 4196,
+          "nitrogenT": 12012.8,
+          "extractionHa": 108136.5,
           "afforestationHa": 27707.0,
           "subStates": {
             "kladde": {
-              "count": 4200,
-              "nitrogenT": 12038.3,
-              "extractionHa": 108822.9,
+              "count": 4196,
+              "nitrogenT": 12012.8,
+              "extractionHa": 108136.5,
               "afforestationHa": 27707.0
             },
             "ansoegt": {
@@ -379,9 +379,9 @@
           }
         },
         "preliminary_grant": {
-          "count": 869,
-          "nitrogenT": 6883.5,
-          "extractionHa": 60367.3,
+          "count": 881,
+          "nitrogenT": 6943.9,
+          "extractionHa": 60835.8,
           "afforestationHa": 0.0
         },
         "preliminary_done": {
@@ -405,15 +405,15 @@
       },
       "extraction": {
         "sketch": {
-          "count": 2814,
-          "nitrogenT": 10846.0,
-          "extractionHa": 149382.5,
+          "count": 2810,
+          "nitrogenT": 10820.5,
+          "extractionHa": 148696.0,
           "afforestationHa": 0.0,
           "subStates": {
             "kladde": {
-              "count": 2814,
-              "nitrogenT": 10846.0,
-              "extractionHa": 149382.5,
+              "count": 2810,
+              "nitrogenT": 10820.5,
+              "extractionHa": 148696.0,
               "afforestationHa": 0.0
             },
             "ansoegt": {
@@ -425,9 +425,9 @@
           }
         },
         "preliminary_grant": {
-          "count": 879,
-          "nitrogenT": 6718.3,
-          "extractionHa": 84915.9,
+          "count": 891,
+          "nitrogenT": 6778.4,
+          "extractionHa": 85391.8,
           "afforestationHa": 0.0
         },
         "preliminary_done": {
@@ -535,7 +535,7 @@
       {
         "year": 2026,
         "quarter": 4,
-        "preliminary": 993,
+        "preliminary": 1006,
         "approved": 864,
         "established": 150
       }
@@ -566,8 +566,8 @@
     },
     "byOwnerOrg": {
       "SGAV": {
-        "count": 1732,
-        "ha": 75285.4,
+        "count": 1745,
+        "ha": 75761.1,
         "byPipelinePhase": {
           "nitrogen": {
             "sketch": {
@@ -591,9 +591,9 @@
               }
             },
             "preliminary_grant": {
-              "count": 841,
-              "nitrogenT": 5246.2,
-              "extractionHa": 45873.8,
+              "count": 853,
+              "nitrogenT": 5306.6,
+              "extractionHa": 46342.2,
               "afforestationHa": 0.0
             },
             "preliminary_done": {
@@ -637,9 +637,9 @@
               }
             },
             "preliminary_grant": {
-              "count": 826,
-              "nitrogenT": 5080.9,
-              "extractionHa": 58284.8,
+              "count": 838,
+              "nitrogenT": 5141.0,
+              "extractionHa": 58760.7,
               "afforestationHa": 0.0
             },
             "preliminary_done": {
@@ -1005,8 +1005,8 @@
           "projectCount": 108
         },
         "municipal": {
-          "ha": 73148.18,
-          "projectCount": 1033
+          "ha": 73624.05,
+          "projectCount": 1046
         },
         "private": {
           "ha": 0.0,
@@ -1033,8 +1033,8 @@
           "projectCount": 34
         },
         "municipal": {
-          "ha": 5858.408,
-          "projectCount": 1258
+          "ha": 5918.796,
+          "projectCount": 1271
         },
         "private": {
           "ha": 67.72,
@@ -1049,8 +1049,8 @@
               "projectCount": 18
             },
             "municipal": {
-              "ha": 144153.74,
-              "projectCount": 2804
+              "ha": 143467.33,
+              "projectCount": 2799
             },
             "private": {
               "ha": 0.0,
@@ -1077,8 +1077,8 @@
               "projectCount": 11
             },
             "municipal": {
-              "ha": 11664.629,
-              "projectCount": 4018
+              "ha": 11639.133,
+              "projectCount": 4013
             },
             "private": {
               "ha": 118.905,
@@ -1093,8 +1093,8 @@
               "projectCount": 57
             },
             "municipal": {
-              "ha": 58284.82,
-              "projectCount": 841
+              "ha": 58760.69,
+              "projectCount": 854
             },
             "private": {
               "ha": 0.0,
@@ -1121,8 +1121,8 @@
               "projectCount": 28
             },
             "municipal": {
-              "ha": 5246.185,
-              "projectCount": 859
+              "ha": 5306.573,
+              "projectCount": 872
             },
             "private": {
               "ha": 0.0,
@@ -2303,7 +2303,7 @@
         "kode": "0561",
         "navn": "Esbjerg",
         "region": "Region Syddanmark",
-        "nitrogenT": 758.3,
+        "nitrogenT": 759.1,
         "extractionHa": 6223.1,
         "extractionKsfHa": 0.0,
         "afforestationMarsHa": 145.2,
@@ -2316,10 +2316,10 @@
         "natura2000Ha": 8289.8,
         "naturePotentialHa": 14150.2,
         "co2EstimatedT": 887817.8,
-        "projectCount": 102,
+        "projectCount": 103,
         "projectsByPhase": {
           "sketches": 46,
-          "assessed": 38,
+          "assessed": 39,
           "approved": 17,
           "established": 1
         },
@@ -2331,10 +2331,10 @@
             "count": 46
           },
           "preliminary": {
-            "nitrogenT": 541.1,
+            "nitrogenT": 541.8,
             "extractionHa": 2606.7,
             "afforestationHa": 0.0,
-            "count": 38
+            "count": 39
           },
           "approved": {
             "nitrogenT": 38.8,
@@ -3119,8 +3119,8 @@
         "kode": "0376",
         "navn": "Guldborgsund",
         "region": "Region Sjælland",
-        "nitrogenT": 465.0,
-        "extractionHa": 4612.2,
+        "nitrogenT": 466.3,
+        "extractionHa": 4626.2,
         "extractionKsfHa": 0.0,
         "afforestationMarsHa": 6.4,
         "afforestationKsfHa": 58.2,
@@ -3132,10 +3132,10 @@
         "natura2000Ha": 8831.1,
         "naturePotentialHa": 12388.0,
         "co2EstimatedT": 431363.4,
-        "projectCount": 159,
+        "projectCount": 160,
         "projectsByPhase": {
           "sketches": 87,
-          "assessed": 47,
+          "assessed": 48,
           "approved": 25,
           "established": 0
         },
@@ -3147,10 +3147,10 @@
             "count": 87
           },
           "preliminary": {
-            "nitrogenT": 256.1,
-            "extractionHa": 2218.5,
+            "nitrogenT": 257.4,
+            "extractionHa": 2232.6,
             "afforestationHa": 0.0,
-            "count": 47
+            "count": 48
           },
           "approved": {
             "nitrogenT": 33.4,
@@ -3221,8 +3221,8 @@
         "kode": "0260",
         "navn": "Halsnæs",
         "region": "Region Hovedstaden",
-        "nitrogenT": 74.1,
-        "extractionHa": 409.5,
+        "nitrogenT": 81.8,
+        "extractionHa": 600.4,
         "extractionKsfHa": 0.0,
         "afforestationMarsHa": 241.5,
         "afforestationKsfHa": 9.9,
@@ -3234,10 +3234,10 @@
         "natura2000Ha": 2916.0,
         "naturePotentialHa": 7587.3,
         "co2EstimatedT": 176091.0,
-        "projectCount": 38,
+        "projectCount": 40,
         "projectsByPhase": {
           "sketches": 35,
-          "assessed": 1,
+          "assessed": 3,
           "approved": 2,
           "established": 0
         },
@@ -3249,10 +3249,10 @@
             "count": 35
           },
           "preliminary": {
-            "nitrogenT": 3.6,
-            "extractionHa": 15.4,
+            "nitrogenT": 11.3,
+            "extractionHa": 206.2,
             "afforestationHa": 0.0,
-            "count": 1
+            "count": 3
           },
           "approved": {
             "nitrogenT": 0.0,
@@ -3425,8 +3425,8 @@
         "kode": "0657",
         "navn": "Herning",
         "region": "Region Midtjylland",
-        "nitrogenT": 784.1,
-        "extractionHa": 11918.8,
+        "nitrogenT": 787.0,
+        "extractionHa": 11935.2,
         "extractionKsfHa": 0.0,
         "afforestationMarsHa": 90.1,
         "afforestationKsfHa": 51.7,
@@ -3438,10 +3438,10 @@
         "natura2000Ha": 3396.4,
         "naturePotentialHa": 15589.6,
         "co2EstimatedT": 657631.1,
-        "projectCount": 96,
+        "projectCount": 97,
         "projectsByPhase": {
           "sketches": 65,
-          "assessed": 11,
+          "assessed": 12,
           "approved": 18,
           "established": 2
         },
@@ -3453,10 +3453,10 @@
             "count": 65
           },
           "preliminary": {
-            "nitrogenT": 87.6,
-            "extractionHa": 1127.6,
+            "nitrogenT": 90.5,
+            "extractionHa": 1144.0,
             "afforestationHa": 0.0,
-            "count": 11
+            "count": 12
           },
           "approved": {
             "nitrogenT": 11.9,
@@ -3476,8 +3476,8 @@
         "kode": "0219",
         "navn": "Hillerød",
         "region": "Region Hovedstaden",
-        "nitrogenT": 66.2,
-        "extractionHa": 701.6,
+        "nitrogenT": 67.0,
+        "extractionHa": 721.8,
         "extractionKsfHa": 0.0,
         "afforestationMarsHa": 0.0,
         "afforestationKsfHa": 6.4,
@@ -3489,10 +3489,10 @@
         "natura2000Ha": 5457.5,
         "naturePotentialHa": 6538.1,
         "co2EstimatedT": 169513.9,
-        "projectCount": 36,
+        "projectCount": 37,
         "projectsByPhase": {
           "sketches": 32,
-          "assessed": 3,
+          "assessed": 4,
           "approved": 1,
           "established": 0
         },
@@ -3504,10 +3504,10 @@
             "count": 32
           },
           "preliminary": {
-            "nitrogenT": 6.1,
-            "extractionHa": 3.1,
+            "nitrogenT": 6.9,
+            "extractionHa": 23.4,
             "afforestationHa": 0.0,
-            "count": 3
+            "count": 4
           },
           "approved": {
             "nitrogenT": 0.0,
@@ -3629,8 +3629,8 @@
         "kode": "0661",
         "navn": "Holstebro",
         "region": "Region Midtjylland",
-        "nitrogenT": 433.9,
-        "extractionHa": 6693.8,
+        "nitrogenT": 432.3,
+        "extractionHa": 6653.2,
         "extractionKsfHa": 0.0,
         "afforestationMarsHa": 119.8,
         "afforestationKsfHa": 42.3,
@@ -3642,19 +3642,19 @@
         "natura2000Ha": 6263.2,
         "naturePotentialHa": 14363.8,
         "co2EstimatedT": 486600.1,
-        "projectCount": 117,
+        "projectCount": 116,
         "projectsByPhase": {
-          "sketches": 79,
+          "sketches": 78,
           "assessed": 17,
           "approved": 17,
           "established": 4
         },
         "byPhase": {
           "sketch": {
-            "nitrogenT": 221.5,
-            "extractionHa": 4999.7,
+            "nitrogenT": 219.9,
+            "extractionHa": 4959.1,
             "afforestationHa": 0.0,
-            "count": 79
+            "count": 78
           },
           "preliminary": {
             "nitrogenT": 199.0,
@@ -3884,8 +3884,8 @@
         "kode": "0756",
         "navn": "Ikast-Brande",
         "region": "Region Midtjylland",
-        "nitrogenT": 353.9,
-        "extractionHa": 5033.6,
+        "nitrogenT": 327.4,
+        "extractionHa": 4372.3,
         "extractionKsfHa": 0.0,
         "afforestationMarsHa": 234.0,
         "afforestationKsfHa": 92.6,
@@ -3897,19 +3897,19 @@
         "natura2000Ha": 5348.6,
         "naturePotentialHa": 11923.8,
         "co2EstimatedT": 296044.5,
-        "projectCount": 62,
+        "projectCount": 58,
         "projectsByPhase": {
-          "sketches": 22,
+          "sketches": 18,
           "assessed": 17,
           "approved": 23,
           "established": 0
         },
         "byPhase": {
           "sketch": {
-            "nitrogenT": 83.2,
-            "extractionHa": 2077.7,
+            "nitrogenT": 56.8,
+            "extractionHa": 1416.4,
             "afforestationHa": 0.0,
-            "count": 22
+            "count": 18
           },
           "preliminary": {
             "nitrogenT": 263.3,
@@ -4037,8 +4037,8 @@
         "kode": "0326",
         "navn": "Kalundborg",
         "region": "Region Sjælland",
-        "nitrogenT": 252.5,
-        "extractionHa": 5402.5,
+        "nitrogenT": 264.9,
+        "extractionHa": 5456.6,
         "extractionKsfHa": 0.0,
         "afforestationMarsHa": 44.2,
         "afforestationKsfHa": 51.0,
@@ -4050,10 +4050,10 @@
         "natura2000Ha": 9366.7,
         "naturePotentialHa": 18002.8,
         "co2EstimatedT": 748660.8,
-        "projectCount": 83,
+        "projectCount": 85,
         "projectsByPhase": {
           "sketches": 65,
-          "assessed": 4,
+          "assessed": 6,
           "approved": 12,
           "established": 2
         },
@@ -4065,10 +4065,10 @@
             "count": 65
           },
           "preliminary": {
-            "nitrogenT": 44.4,
-            "extractionHa": 2074.6,
+            "nitrogenT": 56.8,
+            "extractionHa": 2128.7,
             "afforestationHa": 0.0,
-            "count": 4
+            "count": 6
           },
           "approved": {
             "nitrogenT": 2.3,
@@ -4139,8 +4139,8 @@
         "kode": "0621",
         "navn": "Kolding",
         "region": "Region Syddanmark",
-        "nitrogenT": 638.7,
-        "extractionHa": 1824.6,
+        "nitrogenT": 642.5,
+        "extractionHa": 1849.6,
         "extractionKsfHa": 0.0,
         "afforestationMarsHa": 4144.9,
         "afforestationKsfHa": 80.9,
@@ -4152,10 +4152,10 @@
         "natura2000Ha": 1778.3,
         "naturePotentialHa": 4365.8,
         "co2EstimatedT": 523643.4,
-        "projectCount": 183,
+        "projectCount": 184,
         "projectsByPhase": {
           "sketches": 114,
-          "assessed": 18,
+          "assessed": 19,
           "approved": 44,
           "established": 7
         },
@@ -4167,10 +4167,10 @@
             "count": 114
           },
           "preliminary": {
-            "nitrogenT": 42.9,
-            "extractionHa": 740.2,
+            "nitrogenT": 46.6,
+            "extractionHa": 765.2,
             "afforestationHa": 0.0,
-            "count": 18
+            "count": 19
           },
           "approved": {
             "nitrogenT": 16.0,
@@ -4407,9 +4407,9 @@
         "natura2000Ha": 5340.0,
         "naturePotentialHa": 10615.6,
         "co2EstimatedT": 336844.4,
-        "projectCount": 50,
+        "projectCount": 49,
         "projectsByPhase": {
-          "sketches": 10,
+          "sketches": 9,
           "assessed": 13,
           "approved": 25,
           "established": 2
@@ -4419,7 +4419,7 @@
             "nitrogenT": 53.1,
             "extractionHa": 1143.7,
             "afforestationHa": 0.0,
-            "count": 10
+            "count": 9
           },
           "preliminary": {
             "nitrogenT": 248.1,
@@ -4446,7 +4446,7 @@
         "navn": "Lolland",
         "region": "Region Sjælland",
         "nitrogenT": 228.3,
-        "extractionHa": 1423.7,
+        "extractionHa": 1431.2,
         "extractionKsfHa": 0.0,
         "afforestationMarsHa": 0.0,
         "afforestationKsfHa": 8.7,
@@ -4458,10 +4458,10 @@
         "natura2000Ha": 6066.7,
         "naturePotentialHa": 9205.2,
         "co2EstimatedT": 287677.9,
-        "projectCount": 89,
+        "projectCount": 90,
         "projectsByPhase": {
           "sketches": 67,
-          "assessed": 17,
+          "assessed": 18,
           "approved": 5,
           "established": 0
         },
@@ -4474,9 +4474,9 @@
           },
           "preliminary": {
             "nitrogenT": 17.0,
-            "extractionHa": 150.4,
+            "extractionHa": 157.8,
             "afforestationHa": 0.0,
-            "count": 17
+            "count": 18
           },
           "approved": {
             "nitrogenT": 2.8,
@@ -4598,8 +4598,8 @@
         "kode": "0846",
         "navn": "Mariagerfjord",
         "region": "Region Nordjylland",
-        "nitrogenT": 549.3,
-        "extractionHa": 8367.7,
+        "nitrogenT": 563.4,
+        "extractionHa": 8412.9,
         "extractionKsfHa": 0.0,
         "afforestationMarsHa": 44.4,
         "afforestationKsfHa": 30.0,
@@ -4611,10 +4611,10 @@
         "natura2000Ha": 8202.8,
         "naturePotentialHa": 17086.0,
         "co2EstimatedT": 504994.7,
-        "projectCount": 206,
+        "projectCount": 207,
         "projectsByPhase": {
           "sketches": 162,
-          "assessed": 25,
+          "assessed": 26,
           "approved": 12,
           "established": 7
         },
@@ -4626,10 +4626,10 @@
             "count": 162
           },
           "preliminary": {
-            "nitrogenT": 118.7,
-            "extractionHa": 1140.6,
+            "nitrogenT": 132.8,
+            "extractionHa": 1185.9,
             "afforestationHa": 0.0,
-            "count": 25
+            "count": 26
           },
           "approved": {
             "nitrogenT": 23.4,
@@ -4802,7 +4802,7 @@
         "kode": "0480",
         "navn": "Nordfyns",
         "region": "Region Syddanmark",
-        "nitrogenT": 259.1,
+        "nitrogenT": 259.4,
         "extractionHa": 734.4,
         "extractionKsfHa": 0.0,
         "afforestationMarsHa": 3372.9,
@@ -4815,10 +4815,10 @@
         "natura2000Ha": 3674.7,
         "naturePotentialHa": 5961.1,
         "co2EstimatedT": 191117.6,
-        "projectCount": 135,
+        "projectCount": 136,
         "projectsByPhase": {
           "sketches": 102,
-          "assessed": 21,
+          "assessed": 22,
           "approved": 10,
           "established": 2
         },
@@ -4830,10 +4830,10 @@
             "count": 102
           },
           "preliminary": {
-            "nitrogenT": 57.2,
+            "nitrogenT": 57.5,
             "extractionHa": 124.2,
             "afforestationHa": 0.0,
-            "count": 21
+            "count": 22
           },
           "approved": {
             "nitrogenT": 8.8,
@@ -5618,8 +5618,8 @@
         "kode": "0779",
         "navn": "Skive",
         "region": "Region Midtjylland",
-        "nitrogenT": 471.6,
-        "extractionHa": 7975.0,
+        "nitrogenT": 485.5,
+        "extractionHa": 8074.1,
         "extractionKsfHa": 0.0,
         "afforestationMarsHa": 102.0,
         "afforestationKsfHa": 16.8,
@@ -5631,10 +5631,10 @@
         "natura2000Ha": 2915.8,
         "naturePotentialHa": 9218.1,
         "co2EstimatedT": 396673.8,
-        "projectCount": 132,
+        "projectCount": 133,
         "projectsByPhase": {
           "sketches": 85,
-          "assessed": 25,
+          "assessed": 26,
           "approved": 20,
           "established": 2
         },
@@ -5646,10 +5646,10 @@
             "count": 85
           },
           "preliminary": {
-            "nitrogenT": 192.5,
-            "extractionHa": 1999.9,
+            "nitrogenT": 206.4,
+            "extractionHa": 2098.9,
             "afforestationHa": 0.0,
-            "count": 25
+            "count": 26
           },
           "approved": {
             "nitrogenT": 40.0,
@@ -5873,8 +5873,8 @@
         "kode": "0671",
         "navn": "Struer",
         "region": "Region Midtjylland",
-        "nitrogenT": 78.3,
-        "extractionHa": 614.1,
+        "nitrogenT": 80.9,
+        "extractionHa": 617.6,
         "extractionKsfHa": 0.0,
         "afforestationMarsHa": 8.3,
         "afforestationKsfHa": 4.3,
@@ -5886,10 +5886,10 @@
         "natura2000Ha": 704.4,
         "naturePotentialHa": 2489.5,
         "co2EstimatedT": 137549.7,
-        "projectCount": 28,
+        "projectCount": 29,
         "projectsByPhase": {
           "sketches": 7,
-          "assessed": 10,
+          "assessed": 11,
           "approved": 10,
           "established": 1
         },
@@ -5901,10 +5901,10 @@
             "count": 7
           },
           "preliminary": {
-            "nitrogenT": 64.7,
-            "extractionHa": 146.4,
+            "nitrogenT": 67.2,
+            "extractionHa": 149.9,
             "afforestationHa": 0.0,
-            "count": 10
+            "count": 11
           },
           "approved": {
             "nitrogenT": 0.4,
@@ -6281,8 +6281,8 @@
         "kode": "0573",
         "navn": "Varde",
         "region": "Region Syddanmark",
-        "nitrogenT": 943.6,
-        "extractionHa": 4758.8,
+        "nitrogenT": 946.2,
+        "extractionHa": 4774.3,
         "extractionKsfHa": 0.0,
         "afforestationMarsHa": 330.6,
         "afforestationKsfHa": 24.0,
@@ -6294,19 +6294,19 @@
         "natura2000Ha": 20096.3,
         "naturePotentialHa": 42491.9,
         "co2EstimatedT": 753708.8,
-        "projectCount": 98,
+        "projectCount": 99,
         "projectsByPhase": {
-          "sketches": 44,
+          "sketches": 45,
           "assessed": 24,
           "approved": 26,
           "established": 4
         },
         "byPhase": {
           "sketch": {
-            "nitrogenT": 822.2,
-            "extractionHa": 2131.4,
+            "nitrogenT": 824.8,
+            "extractionHa": 2146.9,
             "afforestationHa": 0.0,
-            "count": 44
+            "count": 45
           },
           "preliminary": {
             "nitrogenT": 88.9,
@@ -6853,19 +6853,19 @@
       "geoLocationId": "717cf99d-e1cc-4bd9-a09d-120055a44c57",
       "nameNormalized": "Nibe Bredning og Langerak",
       "nitrogenGoalT": 2868.1,
-      "nitrogenAchievedT": 1912.3,
-      "nitrogenProgressPct": 66.7,
+      "nitrogenAchievedT": 1931.7,
+      "nitrogenProgressPct": 67.4,
       "nitrogenByPhase": {
         "established": 2.5,
         "approved": 185.3,
-        "preliminary": 1716.8
+        "preliminary": 1736.3
       },
       "extractionPotentialHa": 55576.8,
-      "extractionAchievedHa": 35907.0,
+      "extractionAchievedHa": 36026.5,
       "extractionByPhase": {
         "established": 446.0,
         "approved": 8412.4,
-        "preliminary": 27048.6
+        "preliminary": 27168.0
       },
       "afforestationAchievedHa": 568.9,
       "afforestationByPhase": {
@@ -6877,11 +6877,11 @@
       "countNaturePotentials": 8,
       "projects": {
         "sketches": 639,
-        "assessed": 176,
+        "assessed": 180,
         "approved": 177,
         "established": 23,
         "byStatus": {
-          "preliminary": 151,
+          "preliminary": 155,
           "approved": 98,
           "established": 11
         }
@@ -6894,12 +6894,12 @@
       "geoLocationId": "0b14d367-1c88-4d5e-b815-723d57a7880a",
       "nameNormalized": "Vesterhavet, syd",
       "nitrogenGoalT": 2420.6,
-      "nitrogenAchievedT": 1371.6,
+      "nitrogenAchievedT": 1372.3,
       "nitrogenProgressPct": 56.7,
       "nitrogenByPhase": {
         "established": 4.3,
         "approved": 92.3,
-        "preliminary": 1271.0
+        "preliminary": 1271.8
       },
       "extractionPotentialHa": 28437.1,
       "extractionAchievedHa": 17052.8,
@@ -6918,11 +6918,11 @@
       "countNaturePotentials": 18,
       "projects": {
         "sketches": 429,
-        "assessed": 99,
+        "assessed": 100,
         "approved": 123,
         "established": 25,
         "byStatus": {
-          "preliminary": 79,
+          "preliminary": 80,
           "approved": 83,
           "established": 18
         }
@@ -6932,7 +6932,7 @@
     {
       "id": "db4a9a3e-0b52-48d1-8f56-b7264cff7ea8",
       "name": "Vesterhavet, nord",
-      "geoLocationId": "f0710be1-2d45-4618-8de1-51bf0247138d",
+      "geoLocationId": "fb93b5bd-81f0-40ae-b92d-7f4c190f07e9",
       "nameNormalized": "Vesterhavet, nord",
       "nitrogenGoalT": 2142.8,
       "nitrogenAchievedT": 1319.0,
@@ -6958,7 +6958,7 @@
       "naturePotentialAreaHa": 479.0,
       "countNaturePotentials": 2,
       "projects": {
-        "sketches": 191,
+        "sketches": 187,
         "assessed": 62,
         "approved": 128,
         "established": 22,
@@ -6976,19 +6976,19 @@
       "geoLocationId": "533b6817-a618-4fd4-a80d-014e2a1e71b6",
       "nameNormalized": "Kattegat, Nordsjælland",
       "nitrogenGoalT": 984.6,
-      "nitrogenAchievedT": 196.8,
-      "nitrogenProgressPct": 20.0,
+      "nitrogenAchievedT": 205.8,
+      "nitrogenProgressPct": 20.9,
       "nitrogenByPhase": {
         "established": 20.2,
         "approved": 4.6,
-        "preliminary": 166.5
+        "preliminary": 175.6
       },
       "extractionPotentialHa": 13082.7,
-      "extractionAchievedHa": 3830.7,
+      "extractionAchievedHa": 4045.6,
       "extractionByPhase": {
         "established": 0.0,
         "approved": 915.5,
-        "preliminary": 2915.2
+        "preliminary": 3130.1
       },
       "afforestationAchievedHa": 92.8,
       "afforestationByPhase": {
@@ -7000,11 +7000,11 @@
       "countNaturePotentials": 11,
       "projects": {
         "sketches": 324,
-        "assessed": 39,
+        "assessed": 42,
         "approved": 36,
         "established": 6,
         "byStatus": {
-          "preliminary": 38,
+          "preliminary": 41,
           "approved": 29,
           "established": 6
         }
@@ -7017,12 +7017,12 @@
       "geoLocationId": "bb100235-b3da-4136-9689-98e855dc5586",
       "nameNormalized": "Aarhus Bugt syd, Samsoe og Nordlige Bælthav",
       "nitrogenGoalT": 660.1,
-      "nitrogenAchievedT": 598.8,
-      "nitrogenProgressPct": 90.7,
+      "nitrogenAchievedT": 599.0,
+      "nitrogenProgressPct": 90.8,
       "nitrogenByPhase": {
         "established": 0.4,
         "approved": 32.3,
-        "preliminary": 562.5
+        "preliminary": 562.7
       },
       "extractionPotentialHa": 5647.5,
       "extractionAchievedHa": 2614.1,
@@ -7041,11 +7041,11 @@
       "countNaturePotentials": 19,
       "projects": {
         "sketches": 386,
-        "assessed": 112,
+        "assessed": 113,
         "approved": 57,
         "established": 6,
         "byStatus": {
-          "preliminary": 107,
+          "preliminary": 108,
           "approved": 42,
           "established": 5
         }
@@ -7140,19 +7140,19 @@
       "geoLocationId": "f2926259-8538-427c-a66f-36ec60c70454",
       "nameNormalized": "Lillebælt, Snævringen",
       "nitrogenGoalT": 403.5,
-      "nitrogenAchievedT": 111.9,
-      "nitrogenProgressPct": 27.7,
+      "nitrogenAchievedT": 115.7,
+      "nitrogenProgressPct": 28.7,
       "nitrogenByPhase": {
         "established": 0.5,
         "approved": 6.8,
-        "preliminary": 104.1
+        "preliminary": 107.8
       },
       "extractionPotentialHa": 982.6,
-      "extractionAchievedHa": 457.7,
+      "extractionAchievedHa": 482.6,
       "extractionByPhase": {
         "established": 0.0,
         "approved": 298.5,
-        "preliminary": 159.2
+        "preliminary": 184.2
       },
       "afforestationAchievedHa": 31.6,
       "afforestationByPhase": {
@@ -7164,11 +7164,11 @@
       "countNaturePotentials": 13,
       "projects": {
         "sketches": 100,
-        "assessed": 33,
+        "assessed": 34,
         "approved": 21,
         "established": 5,
         "byStatus": {
-          "preliminary": 33,
+          "preliminary": 34,
           "approved": 20,
           "established": 5
         }
@@ -7189,11 +7189,11 @@
         "preliminary": 215.3
       },
       "extractionPotentialHa": 2344.9,
-      "extractionAchievedHa": 1735.9,
+      "extractionAchievedHa": 1743.3,
       "extractionByPhase": {
         "established": 0.0,
         "approved": 208.8,
-        "preliminary": 1527.1
+        "preliminary": 1534.5
       },
       "afforestationAchievedHa": 0,
       "afforestationByPhase": {
@@ -7205,7 +7205,7 @@
       "countNaturePotentials": 10,
       "projects": {
         "sketches": 81,
-        "assessed": 41,
+        "assessed": 42,
         "approved": 15,
         "established": 0,
         "byStatus": {
@@ -7245,7 +7245,7 @@
       "naturePotentialAreaHa": 51663.9,
       "countNaturePotentials": 24,
       "projects": {
-        "sketches": 132,
+        "sketches": 131,
         "assessed": 73,
         "approved": 55,
         "established": 14,
@@ -7345,19 +7345,19 @@
       "geoLocationId": "ee1f4f60-404f-442c-a684-2d208aa72853",
       "nameNormalized": "Kattegat, Aalborg Bugt",
       "nitrogenGoalT": 212.2,
-      "nitrogenAchievedT": 97.0,
-      "nitrogenProgressPct": 45.7,
+      "nitrogenAchievedT": 110.9,
+      "nitrogenProgressPct": 52.3,
       "nitrogenByPhase": {
         "established": 0.1,
         "approved": 21.8,
-        "preliminary": 74.5
+        "preliminary": 88.4
       },
       "extractionPotentialHa": 14213.6,
-      "extractionAchievedHa": 5001.6,
+      "extractionAchievedHa": 5046.3,
       "extractionByPhase": {
         "established": 127.6,
         "approved": 396.7,
-        "preliminary": 4477.3
+        "preliminary": 4522.0
       },
       "afforestationAchievedHa": 35.6,
       "afforestationByPhase": {
@@ -7369,11 +7369,11 @@
       "countNaturePotentials": 12,
       "projects": {
         "sketches": 170,
-        "assessed": 21,
+        "assessed": 22,
         "approved": 7,
         "established": 5,
         "byStatus": {
-          "preliminary": 13,
+          "preliminary": 14,
           "approved": 3,
           "established": 2
         }
@@ -7468,19 +7468,19 @@
       "geoLocationId": "3b99aa8e-8914-439c-9234-2f479e635d59",
       "nameNormalized": "Groensund",
       "nitrogenGoalT": 123.6,
-      "nitrogenAchievedT": 76.3,
-      "nitrogenProgressPct": 61.7,
+      "nitrogenAchievedT": 77.7,
+      "nitrogenProgressPct": 62.8,
       "nitrogenByPhase": {
         "established": 0.0,
         "approved": 11.5,
-        "preliminary": 64.7
+        "preliminary": 66.1
       },
       "extractionPotentialHa": 771.4,
-      "extractionAchievedHa": 687.8,
+      "extractionAchievedHa": 701.9,
       "extractionByPhase": {
         "established": 0.0,
         "approved": 261.8,
-        "preliminary": 426.0
+        "preliminary": 440.1
       },
       "afforestationAchievedHa": 0,
       "afforestationByPhase": {
@@ -7492,11 +7492,11 @@
       "countNaturePotentials": 0,
       "projects": {
         "sketches": 37,
-        "assessed": 12,
+        "assessed": 13,
         "approved": 6,
         "established": 0,
         "byStatus": {
-          "preliminary": 12,
+          "preliminary": 13,
           "approved": 6,
           "established": 0
         }
@@ -7837,19 +7837,19 @@
       "geoLocationId": "2c22bbd0-58e8-44fe-84c9-d7754169abe9",
       "nameNormalized": "Kalundborg Fjord",
       "nitrogenGoalT": 8.7,
-      "nitrogenAchievedT": 0.0,
-      "nitrogenProgressPct": 0.0,
+      "nitrogenAchievedT": 11.8,
+      "nitrogenProgressPct": 136.0,
       "nitrogenByPhase": {
         "established": 0.0,
         "approved": 0.0,
-        "preliminary": 0.0
+        "preliminary": 11.8
       },
       "extractionPotentialHa": 117.8,
-      "extractionAchievedHa": 0,
+      "extractionAchievedHa": 50.3,
       "extractionByPhase": {
         "established": 0.0,
         "approved": 0.0,
-        "preliminary": 0.0
+        "preliminary": 50.3
       },
       "afforestationAchievedHa": 0,
       "afforestationByPhase": {
@@ -7861,11 +7861,11 @@
       "countNaturePotentials": 0,
       "projects": {
         "sketches": 3,
-        "assessed": 0,
+        "assessed": 1,
         "approved": 0,
         "established": 0,
         "byStatus": {
-          "preliminary": 0,
+          "preliminary": 1,
           "approved": 0,
           "established": 0
         }
@@ -8439,14 +8439,14 @@
       "name": "Isefjord og Roskilde Fjord",
       "geoLocationId": "16626f60-7d48-4aa0-8846-63efddc1893c",
       "nameNormalized": "Isefjord og Roskilde Fjord",
-      "nitrogenAchievedT": 170.5,
-      "extractionAchievedHa": 3722.8,
+      "nitrogenAchievedT": 179.5,
+      "extractionAchievedHa": 3937.7,
       "afforestationAchievedHa": 82.2,
       "naturePotentialAreaHa": 4965.5,
       "countNaturePotentials": 11,
       "projects": {
         "sketches": 301,
-        "assessed": 37,
+        "assessed": 40,
         "approved": 32,
         "established": 5
       }
@@ -8456,14 +8456,14 @@
       "name": "Kalundborg",
       "geoLocationId": "f31f1a37-304a-4e5b-b069-930444eea262",
       "nameNormalized": "Kalundborg",
-      "nitrogenAchievedT": 190.0,
-      "extractionAchievedHa": 6505.4,
+      "nitrogenAchievedT": 201.8,
+      "extractionAchievedHa": 6555.8,
       "afforestationAchievedHa": 109.5,
       "naturePotentialAreaHa": 2095.0,
       "countNaturePotentials": 4,
       "projects": {
         "sketches": 89,
-        "assessed": 10,
+        "assessed": 11,
         "approved": 14,
         "established": 5
       }
@@ -8507,14 +8507,14 @@
       "name": "Lillebælt/Jylland",
       "geoLocationId": "206bbd6e-26f8-4036-b6f3-c7e524854a5d",
       "nameNormalized": "Lillebælt/Jylland",
-      "nitrogenAchievedT": 426.4,
-      "extractionAchievedHa": 2783.6,
+      "nitrogenAchievedT": 430.2,
+      "extractionAchievedHa": 2808.6,
       "afforestationAchievedHa": 180.2,
       "naturePotentialAreaHa": 38453.0,
       "countNaturePotentials": 32,
       "projects": {
         "sketches": 850,
-        "assessed": 70,
+        "assessed": 71,
         "approved": 119,
         "established": 18
       }
@@ -8524,14 +8524,14 @@
       "name": "Limfjorden",
       "geoLocationId": "e7762bdb-1ef7-4fbe-a745-b21e7996f92e",
       "nameNormalized": "Limfjorden",
-      "nitrogenAchievedT": 1912.3,
-      "extractionAchievedHa": 35907.1,
+      "nitrogenAchievedT": 1931.7,
+      "extractionAchievedHa": 36026.5,
       "afforestationAchievedHa": 568.9,
       "naturePotentialAreaHa": 10088.6,
       "countNaturePotentials": 8,
       "projects": {
         "sketches": 639,
-        "assessed": 176,
+        "assessed": 180,
         "approved": 177,
         "established": 23
       }
@@ -8541,14 +8541,14 @@
       "name": "Mariager Fjord",
       "geoLocationId": "3120038c-89b9-4969-b9be-080d41634937",
       "nameNormalized": "Mariager Fjord",
-      "nitrogenAchievedT": 97.0,
-      "extractionAchievedHa": 1906.8,
+      "nitrogenAchievedT": 110.9,
+      "extractionAchievedHa": 1951.5,
       "afforestationAchievedHa": 27.2,
       "naturePotentialAreaHa": 7874.2,
       "countNaturePotentials": 8,
       "projects": {
         "sketches": 133,
-        "assessed": 16,
+        "assessed": 17,
         "approved": 6,
         "established": 3
       }
@@ -8564,7 +8564,7 @@
       "naturePotentialAreaHa": 0,
       "countNaturePotentials": 0,
       "projects": {
-        "sketches": 76,
+        "sketches": 75,
         "assessed": 19,
         "approved": 43,
         "established": 4
@@ -8592,14 +8592,14 @@
       "name": "Odense Fjord",
       "geoLocationId": "dc776228-7379-425b-b8f8-e99c854a99b0",
       "nameNormalized": "Odense Fjord",
-      "nitrogenAchievedT": 391.2,
+      "nitrogenAchievedT": 391.4,
       "extractionAchievedHa": 1416.8,
       "afforestationAchievedHa": 25.4,
       "naturePotentialAreaHa": 21843.9,
       "countNaturePotentials": 17,
       "projects": {
         "sketches": 301,
-        "assessed": 56,
+        "assessed": 57,
         "approved": 28,
         "established": 2
       }
@@ -8615,7 +8615,7 @@
       "naturePotentialAreaHa": 50167.1,
       "countNaturePotentials": 20,
       "projects": {
-        "sketches": 127,
+        "sketches": 126,
         "assessed": 72,
         "approved": 49,
         "established": 14
@@ -8632,7 +8632,7 @@
       "naturePotentialAreaHa": 479.0,
       "countNaturePotentials": 2,
       "projects": {
-        "sketches": 118,
+        "sketches": 115,
         "assessed": 43,
         "approved": 86,
         "established": 18
@@ -8643,14 +8643,14 @@
       "name": "Smålandsfarvandet",
       "geoLocationId": "8438dae5-5799-4b63-8474-48a2502a209f",
       "nameNormalized": "Smaalandsfarvandet",
-      "nitrogenAchievedT": 198.3,
-      "extractionAchievedHa": 3766.0,
+      "nitrogenAchievedT": 199.7,
+      "extractionAchievedHa": 3780.0,
       "afforestationAchievedHa": 63.1,
       "naturePotentialAreaHa": 7451.6,
       "countNaturePotentials": 70,
       "projects": {
         "sketches": 288,
-        "assessed": 84,
+        "assessed": 85,
         "approved": 43,
         "established": 8
       }
@@ -8677,14 +8677,14 @@
       "name": "Vadehavet",
       "geoLocationId": "3120bee1-3417-4d03-b063-8521917ce0cb",
       "nameNormalized": "Vadehavet",
-      "nitrogenAchievedT": 1371.6,
+      "nitrogenAchievedT": 1372.3,
       "extractionAchievedHa": 11676.9,
       "afforestationAchievedHa": 537.9,
       "naturePotentialAreaHa": 13950.6,
       "countNaturePotentials": 13,
       "projects": {
         "sketches": 347,
-        "assessed": 87,
+        "assessed": 88,
         "approved": 103,
         "established": 20
       }
@@ -8746,13 +8746,13 @@
       "geoLocationId": "a0071559-4a81-417a-acad-8559a07171ec",
       "nameNormalized": "Oestersoeen",
       "nitrogenAchievedT": 320.3,
-      "extractionAchievedHa": 3249.6,
+      "extractionAchievedHa": 3257.0,
       "afforestationAchievedHa": 10.4,
       "naturePotentialAreaHa": 1828.4,
       "countNaturePotentials": 16,
       "projects": {
         "sketches": 147,
-        "assessed": 66,
+        "assessed": 67,
         "approved": 19,
         "established": 1
       }
@@ -9006,9 +9006,9 @@
           "mustNotOverlapWithDatasets": null
         },
         {
-          "id": "24118614-790a-47bf-9ee4-2cfbc369399f",
-          "title": "Ekstra tilskudsareal",
-          "type": "ekstra_tilskudsarealer",
+          "id": "ca54c203-362b-49cc-8939-7a3237be6df5",
+          "title": "Naturlig tilgroning",
+          "type": "naturlig_tilgroning",
           "mustOverlapWithDatasets": null,
           "mustNotOverlapWithDatasets": null
         },
@@ -9024,9 +9024,9 @@
           ]
         },
         {
-          "id": "ca54c203-362b-49cc-8939-7a3237be6df5",
-          "title": "Naturlig tilgroning",
-          "type": "naturlig_tilgroning",
+          "id": "24118614-790a-47bf-9ee4-2cfbc369399f",
+          "title": "Ekstra tilskudsareal",
+          "type": "ekstra_tilskudsarealer",
           "mustOverlapWithDatasets": null,
           "mustNotOverlapWithDatasets": null
         },
@@ -9322,11 +9322,11 @@
     }
   ],
   "marsNature": {
-    "uniqueProjects": 2007,
+    "uniqueProjects": 2020,
     "naturePipelineProjects": 960,
     "lavbundProjects": 438,
     "afforestationProjects": 522,
-    "excludedProjects": 1047,
+    "excludedProjects": 1060,
     "uroertSkov": {
       "projectCount": 9,
       "geometryCount": 18,
