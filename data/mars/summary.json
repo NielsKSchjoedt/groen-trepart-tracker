@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-09T19:40:05.538875+00:00",
+  "fetched_at": "2026-12-12T21:15:03.725965+00:00",
   "endpoints": {
     "master-data": {
       "subsidy_schemes": 24,
@@ -12,23 +12,23 @@
       }
     },
     "projects": {
-      "total_count": 2020,
+      "total_count": 2025,
       "by_status": {
-        "6": 1006,
+        "6": 1011,
         "10": 864,
         "15": 150
       },
-      "total_nitrogen_reduction_T": 7823.182,
-      "total_extraction_effort_ha": 114404.691
+      "total_nitrogen_reduction_T": 7854.897,
+      "total_extraction_effort_ha": 114431.633
     },
     "plans": {
       "total_plans": 37,
       "nitrogen_goal_T": 12776.437,
-      "nitrogen_achieved_T": 7747.61,
-      "nitrogen_progress_pct": 60.6,
+      "nitrogen_achieved_T": 7779.325,
+      "nitrogen_progress_pct": 60.9,
       "established_projects": 156,
       "establishment_grant_projects": 876,
-      "preliminary_grant_projects": 1041,
+      "preliminary_grant_projects": 1046,
       "sketch_projects": 5109
     },
     "vos": {
@@ -44,24 +44,10 @@
     "source": "wfs",
     "wfsLayer": "mars:projekter_samlet",
     "wfsUrl": "https://mars.sgav.dk/geo/wfs",
-    "wfsCount": 2007,
-    "count": 2020,
-    "restFallbackCount": 13,
-    "restFallbackIds": [
-      "33f5fefc-d2ae-4eb4-ac5f-f87890721486",
-      "56b08347-e78e-4bbd-baed-ca87ee9d40e1",
-      "5cb987f1-4cbb-45b2-b6fd-7cd4b13a88bb",
-      "6acefa02-2739-4527-b476-4e1989881e98",
-      "88d572a9-11d8-4b51-93ac-07c0fc638383",
-      "89a813e0-f293-4cb7-b078-162d235fb9b7",
-      "b95ba85f-a336-437b-a75f-b74759a33d24",
-      "bf701dbe-22f8-48bb-9bf1-b2ba08be9910",
-      "c07bceea-1e19-473f-a4ac-b029fa57af91",
-      "cef153e9-6c1c-4de1-80ad-9086779cae7e",
-      "e238f1d1-c3a8-4c15-a452-ef4447f320a2",
-      "e3a6d99a-953f-458b-9a91-011252c20ede",
-      "edf1e225-98e1-461c-ad7a-52b2d4ae1d9e"
-    ],
-    "wfsUpdated": "2026-12-09T01:00:00.127000+00:00"
+    "wfsCount": 2025,
+    "count": 2025,
+    "restFallbackCount": 0,
+    "restFallbackIds": [],
+    "wfsUpdated": "2026-12-12T01:00:00.130000+00:00"
   }
 }
