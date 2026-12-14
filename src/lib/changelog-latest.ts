@@ -3,9 +3,9 @@
 
 /** Latest site release, used by the version badge and "Ny version" notice. */
 export const LATEST_RELEASE: { version: string; date: string; summary: string } = {
-  "version": "v1.2.8",
-  "date": "2026-11-26",
-  "summary": "Forsiden vises hurtigere på mobil, fordi kort og grafer først hentes, når de skal bruges"
+  "version": "v1.2.9",
+  "date": "2026-12-14",
+  "summary": "Sidefoden viser nu, hvem der står bag siden"
 };
 
 /** Latest site release version, e.g. "v1.2.8". */

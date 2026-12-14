@@ -17,6 +17,14 @@ Kommende ændringer noteres her løbende.
 
 ---
 
+## v1.2.9 — 14. december 2026
+
+**Sidefoden viser nu, hvem der står bag siden**
+
+### Forbedring
+- Det fremgik ikke af siden, hvem der har lavet den. Sidefoden nævner nu ophavspersonen ved navn med et link til vedkommendes egen hjemmeside, så man kan se, hvem der står bag, og hvor man kan læse mere. Resten af siden og alle tal er uændrede. (Teknisk: link med rel="author" i Footer, samt <link rel="author"> og maintainer i sidens strukturerede data i index.html.)
+---
+
 ## v1.2.8 — 26. november 2026
 
 **Forsiden vises hurtigere på mobil, fordi kort og grafer først hentes, når de skal bruges**
