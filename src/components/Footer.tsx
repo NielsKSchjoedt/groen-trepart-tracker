@@ -116,7 +116,15 @@ export function Footer({ fetchedAt }: FooterProps) {
           </p>
 
           <p>
-            Grøn Trepart Tracker er et uafhængigt, non-profit open source-projekt. Ingen kommercielle
+            Grøn Trepart Tracker er et uafhængigt, non-profit open source-projekt, lavet af{' '}
+            <a
+              href="https://nkschjoedt.com/"
+              rel="author"
+              className="underline underline-offset-2 hover:text-foreground transition-colors decoration-primary/30"
+            >
+              Niels Kristian Schjødt
+            </a>
+            . Ingen kommercielle
             interesser, ingen finansiering fra organisationer eller myndigheder. Siden er bygget med
             omfattende brug af AI —{' '}
             <Link
