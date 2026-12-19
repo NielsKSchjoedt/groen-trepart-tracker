@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-12T21:15:03.725965+00:00",
+  "fetched_at": "2026-12-19T11:13:32.328422+00:00",
   "endpoints": {
     "master-data": {
       "subsidy_schemes": 24,
@@ -12,23 +12,23 @@
       }
     },
     "projects": {
-      "total_count": 2025,
+      "total_count": 2078,
       "by_status": {
-        "6": 1011,
-        "10": 864,
-        "15": 150
+        "6": 1060,
+        "10": 863,
+        "15": 155
       },
-      "total_nitrogen_reduction_T": 7854.897,
-      "total_extraction_effort_ha": 114431.633
+      "total_nitrogen_reduction_T": 8109.327,
+      "total_extraction_effort_ha": 116034.754
     },
     "plans": {
       "total_plans": 37,
       "nitrogen_goal_T": 12776.437,
-      "nitrogen_achieved_T": 7779.325,
-      "nitrogen_progress_pct": 60.9,
-      "established_projects": 156,
-      "establishment_grant_projects": 876,
-      "preliminary_grant_projects": 1046,
+      "nitrogen_achieved_T": 8033.754,
+      "nitrogen_progress_pct": 62.9,
+      "established_projects": 161,
+      "establishment_grant_projects": 875,
+      "preliminary_grant_projects": 1096,
       "sketch_projects": 5109
     },
     "vos": {
@@ -44,10 +44,10 @@
     "source": "wfs",
     "wfsLayer": "mars:projekter_samlet",
     "wfsUrl": "https://mars.sgav.dk/geo/wfs",
-    "wfsCount": 2025,
-    "count": 2025,
+    "wfsCount": 2078,
+    "count": 2078,
     "restFallbackCount": 0,
     "restFallbackIds": [],
-    "wfsUpdated": "2026-12-12T01:00:00.130000+00:00"
+    "wfsUpdated": "2026-12-19T00:59:59.998000+00:00"
   }
 }
