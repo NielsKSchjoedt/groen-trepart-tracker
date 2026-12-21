@@ -1,6 +1,67 @@
 {
-  "generatedAt": "2026-12-19T11:22:28.886018+00:00",
+  "generatedAt": "2026-12-21T14:12:52.309482+00:00",
   "recentRuns": [
+    {
+      "date": "2026-12-21",
+      "runAt": "2026-12-21T14:12:50.258947+00:00",
+      "status": "ok",
+      "sources": {
+        "mars": {
+          "status": "ok",
+          "projects": 2085,
+          "plans": 37,
+          "notes": "All endpoints OK; projects from wfs (7 REST fallback rows)"
+        },
+        "dawa": {
+          "status": "ok",
+          "municipalities": 99,
+          "notes": "DAGI kommunegrænser via plandata; 0 ændret ift. arkiv"
+        },
+        "miljoegis": {
+          "status": "ok",
+          "notes": "6 layers fetched"
+        },
+        "natura2000": {
+          "status": "ok",
+          "notes": "250 Natura 2000 sites, terrestrial est. 772,809 ha (18.0% of land)"
+        },
+        "klimaskovfonden": {
+          "status": "ok",
+          "notes": "283 projects, 3149.7 ha total (3119.2 ha afforestation)"
+        },
+        "section3": {
+          "status": "ok",
+          "notes": "186,628 §3 areas (skipped — count unchanged)"
+        },
+        "forest": {
+          "status": "ok",
+          "notes": "Fredskov: 578949.8 ha; Skovkort: 61588 polygons"
+        },
+        "dst": {
+          "status": "ok",
+          "notes": "Tables: ARE207, SKOV1, FOND19, TILSKUD2"
+        },
+        "vanda": {
+          "status": "ok",
+          "stations": 3358,
+          "notes": "3358 stations, 3358 with coordinates"
+        },
+        "arealdata-biodiversitet": {
+          "status": "ok",
+          "ku1": 239,
+          "ku2": 239,
+          "dce_hits": 83579,
+          "dce_fetched": 0,
+          "notes": "Arealdata WFS. FULL_DCE=False. KU+ audit."
+        },
+        "fvm-markkort-vns": {
+          "status": "ok",
+          "vns": 4213,
+          "municipalities_tagged": 83,
+          "notes": "Vand_Natur_og_Skovprojekter_2026 slim → public + summary"
+        }
+      }
+    },
     {
       "date": "2026-12-19",
       "runAt": "2026-12-19T11:22:27.559160+00:00",
@@ -1775,87 +1836,6 @@
           "vns": 4213,
           "municipalities_tagged": 83,
           "notes": "Vand_Natur_og_Skovprojekter_2026 slim → public + summary"
-        }
-      }
-    },
-    {
-      "date": "2026-10-05",
-      "runAt": "2026-10-05T20:42:44.008989+00:00",
-      "status": "ok",
-      "sources": {
-        "mars": {
-          "status": "ok",
-          "projects": 1605,
-          "plans": 37,
-          "notes": "All endpoints OK"
-        },
-        "dawa": {
-          "status": "ok",
-          "municipalities": 99,
-          "notes": "Skipped — files fresh (< 30 days old)"
-        },
-        "miljoegis": {
-          "status": "ok",
-          "notes": "6 layers fetched"
-        },
-        "natura2000": {
-          "status": "ok",
-          "notes": "250 Natura 2000 sites, terrestrial est. 772,809 ha (18.0% of land)"
-        },
-        "klimaskovfonden": {
-          "status": "ok",
-          "notes": "283 projects, 3149.7 ha total (3119.2 ha afforestation)"
-        },
-        "section3": {
-          "status": "ok",
-          "notes": "186,628 §3 areas (skipped — count unchanged)"
-        },
-        "forest": {
-          "status": "ok",
-          "notes": "Fredskov: 578949.8 ha; Skovkort: 61588 polygons"
-        },
-        "dst": {
-          "status": "ok",
-          "notes": "Tables: ARE207, SKOV1, FOND19, TILSKUD2"
-        },
-        "vanda": {
-          "status": "ok",
-          "stations": 2928,
-          "notes": "2928 stations, 2928 with coordinates"
-        },
-        "arealdata-biodiversitet": {
-          "status": "ok",
-          "ku1": 239,
-          "ku2": 239,
-          "dce_hits": 83579,
-          "dce_fetched": 83579,
-          "notes": "Arealdata WFS. FULL_DCE=True. KU+ audit."
-        },
-        "fvm-markkort-vns": {
-          "status": "ok",
-          "vns": 4213,
-          "municipalities_tagged": 83,
-          "notes": "Vand_Natur_og_Skovprojekter_2026 slim → public + summary"
-        },
-        "kommune-ranking": {
-          "status": "ok",
-          "notes": "Sprint 6 kommune competition ranking"
-        },
-        "markkort-marker-2026": {
-          "status": "ok",
-          "notes": "Marker_2026 per-kommune bbox fetch (0 errors)"
-        },
-        "section3-by-kommune": {
-          "status": "ok",
-          "notes": "§3 ais_par3 per-kommune bbox fetch (0 errors)"
-        },
-        "kommune-benchmark": {
-          "status": "ok",
-          "notes": "Sprint 4 B1/B2/B3 + B4 værdi-beskyttelse + national fordelings-simulering"
-        },
-        "kommune-oplande": {
-          "status": "ok",
-          "notes": "Sprint 6 kommune × opland crosswalk"
         }
       }
     }
