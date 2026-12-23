@@ -1,6 +1,67 @@
 {
-  "generatedAt": "2026-12-22T13:23:06.640876+00:00",
+  "generatedAt": "2026-12-23T13:04:45.230555+00:00",
   "recentRuns": [
+    {
+      "date": "2026-12-23",
+      "runAt": "2026-12-23T13:04:43.504487+00:00",
+      "status": "ok",
+      "sources": {
+        "mars": {
+          "status": "ok",
+          "projects": 2128,
+          "plans": 37,
+          "notes": "All endpoints OK; projects from wfs"
+        },
+        "dawa": {
+          "status": "ok",
+          "municipalities": 99,
+          "notes": "DAGI kommunegrænser via plandata; 0 ændret ift. arkiv"
+        },
+        "miljoegis": {
+          "status": "ok",
+          "notes": "6 layers fetched"
+        },
+        "natura2000": {
+          "status": "ok",
+          "notes": "250 Natura 2000 sites, terrestrial est. 772,809 ha (18.0% of land)"
+        },
+        "klimaskovfonden": {
+          "status": "ok",
+          "notes": "283 projects, 3149.7 ha total (3119.2 ha afforestation)"
+        },
+        "section3": {
+          "status": "ok",
+          "notes": "186,628 §3 areas (skipped — count unchanged)"
+        },
+        "forest": {
+          "status": "ok",
+          "notes": "Fredskov: 578949.8 ha; Skovkort: 61588 polygons"
+        },
+        "dst": {
+          "status": "ok",
+          "notes": "Tables: ARE207, SKOV1, FOND19, TILSKUD2"
+        },
+        "vanda": {
+          "status": "ok",
+          "stations": 3361,
+          "notes": "3361 stations, 3361 with coordinates"
+        },
+        "arealdata-biodiversitet": {
+          "status": "ok",
+          "ku1": 239,
+          "ku2": 239,
+          "dce_hits": 83579,
+          "dce_fetched": 0,
+          "notes": "Arealdata WFS. FULL_DCE=False. KU+ audit."
+        },
+        "fvm-markkort-vns": {
+          "status": "ok",
+          "vns": 4213,
+          "municipalities_tagged": 83,
+          "notes": "Vand_Natur_og_Skovprojekter_2026 slim → public + summary"
+        }
+      }
+    },
     {
       "date": "2026-12-22",
       "runAt": "2026-12-22T13:23:04.361775+00:00",
@@ -1753,67 +1814,6 @@
           "status": "ok",
           "stations": 3114,
           "notes": "3114 stations, 3114 with coordinates"
-        },
-        "arealdata-biodiversitet": {
-          "status": "ok",
-          "ku1": 239,
-          "ku2": 239,
-          "dce_hits": 83579,
-          "dce_fetched": 0,
-          "notes": "Arealdata WFS. FULL_DCE=False. KU+ audit."
-        },
-        "fvm-markkort-vns": {
-          "status": "ok",
-          "vns": 4213,
-          "municipalities_tagged": 83,
-          "notes": "Vand_Natur_og_Skovprojekter_2026 slim → public + summary"
-        }
-      }
-    },
-    {
-      "date": "2026-11-04",
-      "runAt": "2026-11-04T21:08:22.688310+00:00",
-      "status": "ok",
-      "sources": {
-        "mars": {
-          "status": "ok",
-          "projects": 1666,
-          "plans": 37,
-          "notes": "All endpoints OK"
-        },
-        "dawa": {
-          "status": "ok",
-          "municipalities": 99,
-          "notes": "Static boundaries (DAWA shut down — HTTP 410)"
-        },
-        "miljoegis": {
-          "status": "ok",
-          "notes": "6 layers fetched"
-        },
-        "dst": {
-          "status": "ok",
-          "notes": "Tables: ARE207, SKOV1, FOND19, TILSKUD2"
-        },
-        "vanda": {
-          "status": "ok",
-          "stations": 3114,
-          "notes": "3114 stations, 3114 with coordinates"
-        },
-        "natura2000": {
-          "status": "ok",
-          "notes": "250 Natura 2000 sites, terrestrial est. 772,809 ha (18.0% of land)"
-        },
-        "section3": {
-          "status": "ok",
-          "notes": "186,628 §3 areas (skipped — count unchanged)"
-        },
-        "forest": {
-          "status": "ok",
-          "notes": "Fredskov: 578949.8 ha; Skovkort: 61588 polygons"
-        },
-        "klimaskovfonden": {
-          "status": "ok",
-          "notes": "283 projects, 3149.7 ha total (3119.2 ha afforestation)"
         },
         "arealdata-biodiversitet": {
           "status": "ok",
